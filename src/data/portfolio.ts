@@ -55,12 +55,12 @@ export const skillCategories = [
   {
     label: 'C',
     title: 'Testing & Quality Assurance',
-    skills: ['Oracle-Based Reconciliation Testing', 'Regression Validation', 'Defect Tracking', 'Root-Cause Analysis', 'Field-by-Field Data Validation'],
+    skills: ['Oracle-Based Reconciliation Testing', 'Regression Validation', 'Defect Tracking', 'Root-Cause Analysis', 'Field-by-Field Data Validation', 'pytest', 'Playwright'],
   },
   {
     label: 'D',
     title: 'Deployment & CI/CD',
-    skills: ['Render', 'GitHub-to-Render Auto Deployment', 'Gunicorn', 'WhiteNoise', 'Build Pipelines', 'Environment-Based Configuration', 'Scheduled Jobs', 'Git', 'GitHub', 'Linux'],
+    skills: ['Docker', 'GitHub Actions', 'Render', 'GitHub-to-Render Auto Deployment', 'Gunicorn', 'WhiteNoise', 'Build Pipelines', 'Environment-Based Configuration', 'Scheduled Jobs', 'Git', 'GitHub', 'Linux'],
   },
   {
     label: 'E',
