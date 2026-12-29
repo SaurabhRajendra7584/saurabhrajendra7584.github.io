@@ -296,17 +296,6 @@ export const independentProjects = [
     status: 'Completed',
   },
   {
-    id: 'sales-pipeline',
-    title: 'Automated Sales Data Pipeline',
-    technologies: ['Python', 'AWS S3', 'AWS Redshift', 'AWS QuickSight'],
-    description:
-      'An automated e-commerce sales reporting pipeline that lands raw order CSVs in Amazon S3, then uses Python, Pandas, and AWS Lambda to clean missing values, remove duplicates, and standardize fields. Processed data is loaded into Amazon Redshift for analysis, with scheduled daily runs and an Amazon QuickSight dashboard tracking revenue, order volume, cancellations, and customer retention.',
-    features: [],
-    githubUrl: 'https://github.com/SaurabhRajendra7584/automated-sales-data-pipeline',
-    category: 'Cloud Data Engineering',
-    status: 'Completed',
-  },
-  {
     id: 'refinr',
     title: 'Refinr – CSV Cleaning ETL',
     technologies: ['Python', 'ETL', 'CSV Processing', 'Data Cleaning'],
