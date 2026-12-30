@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Phone, MapPin, Linkedin, Github, Send, Loader2, CheckCircle2, AlertCircle } from 'lucide-react';
+import { Mail, MapPin, Linkedin, Github, Send, Loader2, CheckCircle2, AlertCircle } from 'lucide-react';
 import { personalInfo } from '@/data/portfolio';
 import { isEmailJsConfigured, sendContactEmail } from '@/lib/emailjs';
 import { Section, SectionHeading } from '@/components/ui/Section';
@@ -69,7 +69,6 @@ export function Contact() {
 
   const contactItems = [
     { icon: Mail, label: 'Email', value: personalInfo.email, href: `mailto:${personalInfo.email}` },
-    { icon: Phone, label: 'Phone', value: personalInfo.phone, href: `tel:${personalInfo.phone.replace(/[^+\d]/g, '')}` },
     { icon: MapPin, label: 'Location', value: personalInfo.location, href: null },
     { icon: Linkedin, label: 'LinkedIn', value: 'saurabhrajendradubey', href: personalInfo.linkedin },
     { icon: Github, label: 'GitHub', value: 'SaurabhRajendra7584', href: personalInfo.github },

@@ -1,26 +1,27 @@
 export const personalInfo = {
   fullName: 'Saurabh Dubey',
   title: 'AI Automation Engineer',
-  subtitle: 'Python, Django, ETL & Deployment',
+  subtitle: 'Python, Django, ETL & AI Integration',
   location: 'Mumbai, India',
-  phone: '+91-9503371603',
   email: 'dubeysaurabhrajendra@gmail.com',
   linkedin: 'https://www.linkedin.com/in/saurabhrajendradubey',
   github: 'https://github.com/SaurabhRajendra7584',
   brandTagline: 'Building Reliable Systems. Automating Complex Workflows.',
-  heroHeadline: 'Engineering Intelligent Systems Through Python & Automation.',
+  heroHeadline: 'Automating Business Workflows With AI & Python.',
   heroDescription:
-    'I design, build, test, and deploy production-ready business applications and data automation systems. From Django-powered platforms and ETL pipelines to cloud data engineering and workflow automation, I focus on turning complex business processes into reliable, scalable solutions.',
+    'I automate business workflows with AI, Python, Django, and ETL pipelines, and I build, test, and deploy the applications behind them. My focus is turning repetitive manual processes into reliable, scalable systems.',
   heroSupporting:
-    'An Automation Engineer working across Python, Django, ETL pipelines, and production deployment. I build practical business systems that replace repetitive manual processes with reliable, data-driven applications.',
+    'An AI Automation Engineer who replaces repetitive manual work with reliable, data-driven applications using Python, Django, ETL pipelines, and AI tools such as the Claude API.',
   aboutBio: [
-    "I am an Automation Engineer with hands-on experience designing, testing, and deploying production business systems using Python and Django.",
-    'At Ravasco Transmission & Packing Pvt. Ltd., I work as the primary technical lead for an ETL-driven costing platform that replaced a legacy Excel-based workflow containing over 1,300 rows. I also built and maintain a separate internal platform for automating technical data sheets, and have since merged the two into one unified platform. I am now developing a CRM for Ravasco to replace Excel-based lead and quotation tracking.',
+    'I am an AI Automation Engineer focused on automating manual business work. I design, test, and deploy production systems with Python, Django, and ETL pipelines, and use that foundation to apply AI where it helps.',
+    'On the AI side, I built a research-paper assistant on the Claude API that summarizes an uploaded document and answers questions about it with cited passages.',
+    'At Ravasco Transmission & Packing Pvt. Ltd., I work as the primary technical lead for an ETL-driven costing platform that replaced a legacy Excel-based workflow containing over 1,300 rows. I also built and maintain a separate internal platform for automating technical data sheets, and have since merged the two into one unified platform. I am now developing a CRM for Ravasco to replace Excel-based lead and quotation tracking, with AI-assisted document summarization and follow-up drafts.',
     'My experience includes backend development, ETL pipelines, data validation, REST APIs, authentication systems, CI/CD-based deployment, and production debugging.',
     'Alongside my professional work, I have developed data engineering projects using Microsoft Azure, AWS, and Google BigQuery.',
     'I enjoy solving practical business problems through clean engineering, reliable automation, and efficient data systems.',
   ],
   aboutHighlights: [
+    'AI & Workflow Automation',
     'Production Django Applications',
     'ETL & Data Engineering',
     'Backend Development',
@@ -112,11 +113,11 @@ export const experiences = [
       },
       {
         heading: 'Cost Optimization',
-        body: 'Reviewed Render memory and CPU utilization and right-sized hosting from the Pro plan to the Starter plan, reducing recurring hosting costs without performance impact.',
+        body: 'Reviewed hosting resource utilization and matched capacity to actual usage, reducing recurring costs without performance impact.',
       },
       {
         heading: 'Production Support',
-        body: 'Debugged a token-refresh incident caused by a library upgrade resolving to the wrong user model. Fixed an authentication bypass on a cached endpoint. Made revision snapshots atomic using database transactions.',
+        body: 'Diagnose and resolve production issues, including those arising from dependency upgrades, and use database transactions to keep revision history consistent.',
       },
     ],
   },
@@ -161,19 +162,18 @@ export const featuredProjects = [
       'An ETL-driven costing and quotation platform designed to replace a legacy Excel-based workflow with a structured, master-driven application.',
     caseStudy: {
       businessProblem: 'A legacy Excel-based costing workflow with over 1,300 rows was error-prone, difficult to maintain, and lacked structured data validation. The business needed a reliable, auditable system to replace manual calculations.',
-      legacyLimitations: 'The legacy workbook contained inconsistent grade values, silent-zero fallbacks on missing lookups, and unit mismatches that went undetected. There was no validation chain or audit trail.',
+      legacyLimitations: 'A flat workbook offered no enforced validation chain or audit trail, so data consistency depended on manual checks.',
       architecture: 'A Django-based web application with a master-driven database design, replacing the flat Excel register with normalized master tables for grades, models, and pricing parameters.',
       etlPipeline: 'Designed a four-stage Parse → Map → Validate → Feed pipeline to load a legacy Excel register containing over 1 million rows and 200+ columns into master-driven database tables.',
       validation: 'Used the legacy workbook as an oracle and validated a 26-step calculation chain field by field, achieving a 100% match across 2,000+ quotations for the M-24 grade.',
       challenges: [
-        'Normalized 55 inconsistent grade values into canonical master keys.',
-        'Identified and corrected a null lookup that silently zeroed weights.',
-        'Identified and corrected a per-kg versus per-metre unit mismatch that inflated prices by approximately 376%.',
-        'Replaced silent-zero fallbacks with strict validation stops.',
+        'Standardized source values into canonical master keys.',
+        'Enforced consistent units across the calculation chain.',
+        'Added strict validation so incomplete inputs stop processing instead of passing through.',
       ],
       outcomes: [
         '100% oracle match across 2,000+ quotations for the M-24 grade.',
-        'Eliminated silent data quality defects that had been inflating costs.',
+        'Data-quality checks that surface problems before they reach a quotation.',
         'Designed an email-based ingestion agent as a single entry point for incoming models, feeding the Costing Tool data format.',
       ],
     },
@@ -192,7 +192,7 @@ export const featuredProjects = [
       legacyLimitations: 'Manual document generation lacked version control, role-based access, and standardized formatting across standards (IS, ISO, DIN, ASTM).',
       architecture: 'A Django 5.2 + Django REST Framework application with PostgreSQL, JWT authentication, role-based access control, and WeasyPrint/Jinja2 for PDF generation.',
       etlPipeline: 'Asynchronous batch PDF export pipeline for generating multiple technical data sheets concurrently.',
-      validation: 'Audited the codebase and fixed 10 defects including non-atomic writes, out-of-order asynchronous responses, and unbounded database queries.',
+      validation: 'Audited the codebase and hardened transaction handling, asynchronous request handling, and database query performance.',
       challenges: [
         'Implemented device-aware OTP login for secure access.',
         'Role-based access control for different user types.',
@@ -201,7 +201,7 @@ export const featuredProjects = [
       outcomes: [
         'Automated technical data sheet generation.',
         'QAP PDF generation according to international standards.',
-        'Fixed 10 production defects including non-atomic writes and unbounded queries.',
+        'Improved reliability and performance following a codebase audit.',
         'Production deployment with PostgreSQL integration.',
       ],
     },
@@ -242,7 +242,7 @@ export const featuredProjects = [
     overview:
       'A role-based CRM being built on the unified Costing Tool + TDS platform to replace Excel-based lead and quotation tracking, bringing leads, customers, quotations, and follow-ups into one system.',
     caseStudy: {
-      businessProblem: 'Leads and quotations were tracked in Excel. There was no proper tracking of where each lead stood, follow-ups were being missed, and sales and management had no single view of customer activity.',
+      businessProblem: 'Leads and quotations were tracked in Excel. The business needed clear tracking of where each lead stood, dependable follow-ups, and a single view of customer activity for sales and management.',
       legacyLimitations: 'Excel offered no follow-up reminders, no history of interactions per customer, and no access control. The quotation tracker was also disconnected from the Costing Tool and TDS systems, so the same information was kept in several places.',
       architecture: 'Built inside the unified Costing Tool + TDS application: the same login, the same merged PostgreSQL database, and the same role-based access. Customers, plants, leads, enquiries, quotations, and follow-ups are designed as linked records, so a quotation can be traced back to the costing and technical data sheet behind it.',
       modules: [

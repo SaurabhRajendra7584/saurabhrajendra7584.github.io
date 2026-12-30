@@ -1,4 +1,4 @@
-import { Mail, Phone, Linkedin, Github, MapPin, ArrowUp } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, ArrowUp } from 'lucide-react';
 import { personalInfo, navLinks } from '@/data/portfolio';
 
 export function Footer() {
@@ -56,15 +56,6 @@ export function Footer() {
                 >
                   <Mail size={14} className="flex-none" />
                   <span className="break-all">{personalInfo.email}</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`tel:${personalInfo.phone.replace(/[^+\d]/g, '')}`}
-                  className="flex items-center gap-2 text-sm text-ink-2 transition-colors hover:text-accent"
-                >
-                  <Phone size={14} className="flex-none" />
-                  {personalInfo.phone}
                 </a>
               </li>
               <li className="flex items-center gap-2 text-sm text-ink-2">
