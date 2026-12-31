@@ -164,7 +164,7 @@ export const featuredProjects = [
       businessProblem: 'A legacy Excel-based costing workflow with over 1,300 rows was error-prone, difficult to maintain, and lacked structured data validation. The business needed a reliable, auditable system to replace manual calculations.',
       legacyLimitations: 'A flat workbook offered no enforced validation chain or audit trail, so data consistency depended on manual checks.',
       architecture: 'A Django-based web application with a master-driven database design, replacing the flat Excel register with normalized master tables for grades, models, and pricing parameters.',
-      etlPipeline: 'Designed a four-stage Parse → Map → Validate → Feed pipeline to load a legacy Excel register containing over 1 million rows and 200+ columns into master-driven database tables.',
+      etlPipeline: 'Designed a four-stage Parse → Map → Validate → Feed pipeline to load a legacy Excel register containing over 1,300 rows and 200+ columns into master-driven database tables.',
       validation: 'Used the legacy workbook as an oracle and validated a 26-step calculation chain field by field, achieving a 100% match across 2,000+ quotations for the M-24 grade.',
       challenges: [
         'Standardized source values into canonical master keys.',
